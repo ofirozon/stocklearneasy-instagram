@@ -410,3 +410,9 @@ One improvement per run of `stocklearneasy-ig-improve`. Read before choosing.
 - **Housekeeping:** gitignored old-format reel.mp4 files left in scheduled/25, 26, 27, 28, 29, 30.11 moved into the matching skipped/*-old-format folders; empty 25, 28, 29 folders removed. publish.py keys on reel.json, so they could not have posted, but the queue folder now shows only what will go out.
 - **Pipeline:** SLE imports clean, test_compliance 7 OK. No code changed, no rebuild. Hebrew untouched.
 - **Numbers (7d, SLE):** 3 followers, 10 posts, reach 260, views 325, 0 likes, comments, saves or shares, 0 visits, 0 follows. 116 the 22.11 correction re-air (avg watch 8.0s), 96 the 20.11 news reel; others 1 to 17; the 06:00 ETF post at reach 1 so far. Downloads 16.10 to 19.11: 29 first-time, 2 from a referrer. Followers flat. Nothing credited.
+
+## 2026-12-18: no backlog item (file missing, autofill off); first run logged on the Pi
+- **Backlog:** `instagram-backlog.md` is not on this machine, so no item picked or marked, no monthly review, no "Where it stands" update. Last known count (28.10): 90 done, 10 on Ofir. `asc-tools` is missing too, so downloads.md stays frozen at 19.11.
+- **Numbers:** 3 followers, 0 posts in the last 7 days (reach 0). The six posts 25.11 to 7.12 each reached 1. Next queued: 20.12 12:00 UTC (revenue vs profit), caption has disclaimer and App Store line; last 6 publish runs succeeded. Nothing credited. Abandon check not due (28.1.2027).
+- **Pipeline:** no code changed, no rebuild. `slei-venv` is not at `~/.local/share` on the Pi, so the SKILL's import check cannot run as written.
+- **Seen, not changed:** `stocklearneasy-ig-watchdog.sh` uses BSD `date -v`, which fails on Linux, so its 30-hour check is wrong here. Hebrew account untouched.
