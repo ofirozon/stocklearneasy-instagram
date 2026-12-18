@@ -281,7 +281,7 @@ def render_frame(html: str, png_path: Path):
     html_path = png_path.with_suffix(".html")
     html_path.write_text(html, encoding="utf-8")
     subprocess.run(
-        [CHROME, "--headless", "--disable-gpu", "--hide-scrollbars",
+        [CHROME, "--headless", "--timeout=15000", "--disable-gpu", "--hide-scrollbars",
          "--virtual-time-budget=5000", f"--screenshot={png_path.resolve()}",
          f"--window-size={WIDTH},{HEIGHT}", f"file://{html_path.resolve()}"],
         check=True, capture_output=True, timeout=45,
