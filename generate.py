@@ -1241,7 +1241,7 @@ def hook_thumb_px(html_path: Path):
     """
     html_path = html_path.resolve()
     out = subprocess.run(
-        [CHROME, "--headless", "--disable-gpu", "--virtual-time-budget=5000",
+        [CHROME, "--headless", "--timeout=15000", "--disable-gpu", "--virtual-time-budget=5000",
          f"--window-size={CARD_SIZE},{CARD_HEIGHT}", "--dump-dom", f"file://{html_path}"],
         capture_output=True, text=True, timeout=30,
     ).stdout
@@ -1308,7 +1308,7 @@ def render_png(html_path: Path, png_path: Path):
         # settled: the local fonts are loaded and the fit script has run.
         # Without it Chrome shot the page before the font arrived, which is
         # how the old cards ended up in Helvetica.
-        [CHROME, "--headless", "--disable-gpu", "--hide-scrollbars",
+        [CHROME, "--headless", "--timeout=15000", "--disable-gpu", "--hide-scrollbars",
          "--virtual-time-budget=5000",
          f"--screenshot={png_path}", f"--window-size={CARD_SIZE},{CARD_HEIGHT}",
          f"file://{html_path}"],
