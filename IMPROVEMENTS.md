@@ -416,3 +416,12 @@ One improvement per run of `stocklearneasy-ig-improve`. Read before choosing.
 - **Numbers:** 3 followers, 0 posts in the last 7 days (reach 0). The six posts 25.11 to 7.12 each reached 1. Next queued: 20.12 12:00 UTC (revenue vs profit), caption has disclaimer and App Store line; last 6 publish runs succeeded. Nothing credited. Abandon check not due (28.1.2027).
 - **Pipeline:** no code changed, no rebuild. `slei-venv` is not at `~/.local/share` on the Pi, so the SKILL's import check cannot run as written.
 - **Seen, not changed:** `stocklearneasy-ig-watchdog.sh` uses BSD `date -v`, which fails on Linux, so its 30-hour check is wrong here. Hebrew account untouched.
+
+## 2026-12-19: reach change, the 22.12 post goes out as a Reel again
+- **Backlog:** `instagram-backlog.md` still not on the Pi; no item marked. Worked from this file and IG-PLAN.md.
+- **Found:** the autopilot (`~/agent manger`) made and approved a Reel for 22.12, the queue's text review then refused that draft for one caption sentence, and the rewrite was queued as a carousel but recorded as "reel".
+- **Shipped, in code:** a rewritten draft now gets its video again from the saved clip, no new Kling credits (agent-manager `b9da25f`, local commit; new test fails without the fix, 932 tests OK).
+- **Shipped, in the queue:** 22.12 12:00 UTC now has `reel.json` and `cover.jpg`, 40s, silent; text and visual checks approved, frames inspected, asset URL returns 200. Carousel images stay as the fallback.
+- **Number to move:** reach of the 22.12 post (last carousels and images: 1; reels in November: 8 to 116). Target stays one post at 50 by 5.1.2027. No claim before it is published.
+- **Still limiting reels:** 20.12 (a reel day) goes out as a carousel because the Kling server was not signed in for the autopilot's run (`ig_reel_skipped`, 18.12). New topics will keep falling back until that login works on the Pi.
+- **Numbers:** 3 followers, 0 posts in the last 7 days. Last six posts (25.11 to 7.12) reach 1 each.
