@@ -425,3 +425,12 @@ One improvement per run of `stocklearneasy-ig-improve`. Read before choosing.
 - **Number to move:** reach of the 22.12 post (last carousels and images: 1; reels in November: 8 to 116). Target stays one post at 50 by 5.1.2027. No claim before it is published.
 - **Still limiting reels:** 20.12 (a reel day) goes out as a carousel because the Kling server was not signed in for the autopilot's run (`ig_reel_skipped`, 18.12). New topics will keep falling back until that login works on the Pi.
 - **Numbers:** 3 followers, 0 posts in the last 7 days. Last six posts (25.11 to 7.12) reach 1 each.
+
+## 2026-12-20: reach change, a short number question on the first frame; search words open the caption
+- **Backlog is back** (`~/goal cowwork/instagram-backlog.md`, written 19.12). Items 1, 2 and 3 marked done. Item 4 (weekly glossary carousel) is unblocked and not started. Item 5: see its line.
+- **Shipped, in code** (agent-manager `d655b96`, local commit): the autopilot's cover title is one question of at most 6 words with a number from the lesson. Gated: one re-ask, then the post goes out anyway and logs `ig_hook_gate_missed`. The caption's first line opens with the topic name. 935 tests OK.
+- **Tried live on the writer:** "Are emotions costing investors 4% yearly?", "Buy at $50.05, sell at $50.00?", "Does 10+ years change your risk?" all pass.
+- **When it shows:** posts written from 21.12 on (24.12 slot and later). 21 to 23.12 were already approved and are unchanged.
+- **Number to move:** reach of the first gated posts, and average watch time (20.12 local Reel: reach 1, watch 2.0s). Target stays one post at 50 by 5.1.2027.
+- **Pipeline:** no publisher code changed, no rebuild. Hebrew untouched.
+- **Numbers (7d, SLE):** 3 followers, 1 post, reach 1, views 2, 0 likes, comments, saves, shares, visits, follows. Downloads by day show 0 on 16 to 18.12.
