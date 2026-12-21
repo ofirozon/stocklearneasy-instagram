@@ -434,3 +434,10 @@ One improvement per run of `stocklearneasy-ig-improve`. Read before choosing.
 - **Number to move:** reach of the first gated posts, and average watch time (20.12 local Reel: reach 1, watch 2.0s). Target stays one post at 50 by 5.1.2027.
 - **Pipeline:** no publisher code changed, no rebuild. Hebrew untouched.
 - **Numbers (7d, SLE):** 3 followers, 1 post, reach 1, views 2, 0 likes, comments, saves, shares, visits, follows. Downloads by day show 0 on 16 to 18.12.
+
+## 2026-12-21: reach change, weekly "save this" glossary carousel (backlog item 4)
+- **Shipped, in code** (agent-manager, ig_autopilot.py + templates/ig/topics.json + tests; 937 tests OK): Thursday slots take a glossary topic (4 to 5 app glossary terms with their one-line meanings as the only facts, a table slide plus a "save this" slide); other weekdays skip glossary topics. Nine topics, 41 of the 82 terms. Cover hook "Know these N terms?" has its number in the facts, so the hook gate passes. Gated by the existing text and visual review only; no separate code check for the save line.
+- **Number to move:** saves and shares on the first Thursday glossary post (now 0 across all posts), and its reach. Target stays one post at 50 by 5.1.2027.
+- **Not verified live:** no model or Chrome render run on the Pi (render uses a macOS Chrome path), so the first glossary post is the first real test. If review refuses it three times, the topic rests 14 days and the autopilot logs it.
+- **Pipeline:** SLE repo code untouched, no rebuild needed. Hebrew untouched (item 5 still holds). Backlog items 1 to 4 done; 5 half done.
+- **Numbers (7d, SLE):** 3 followers, 1 post, reach 4, views 5, 0 likes, comments, saves, shares, visits, follows. 20.12 Reel: avg watch 1.4s.
