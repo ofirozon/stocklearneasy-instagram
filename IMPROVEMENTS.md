@@ -441,3 +441,11 @@ One improvement per run of `stocklearneasy-ig-improve`. Read before choosing.
 - **Not verified live:** no model or Chrome render run on the Pi (render uses a macOS Chrome path), so the first glossary post is the first real test. If review refuses it three times, the topic rests 14 days and the autopilot logs it.
 - **Pipeline:** SLE repo code untouched, no rebuild needed. Hebrew untouched (item 5 still holds). Backlog items 1 to 4 done; 5 half done.
 - **Numbers (7d, SLE):** 3 followers, 1 post, reach 4, views 5, 0 likes, comments, saves, shares, visits, follows. 20.12 Reel: avg watch 1.4s.
+
+## 2026-12-22: no code change; 22.12 Reel published, first read
+- **Backlog:** items 1 to 4 done, 5 half done (Hebrew item 2 still held until the English hook shows a result). Nothing unblocked, so nothing padded. No Hebrew change.
+- **22.12 12:00 UTC (the 40s silent Reel, published 12:01):** reach 1, views 1, avg watch 1.0s after about 7h. 20.12 Reel: reach 4, watch 1.4s. Watch time near 1s on both Reels means viewers leave on the first frame; the hook gate (20.12) only reaches posts written from 21.12 (24.12 slot on). 23.12 and 24.12 hooks already carry a number question.
+- **Queue checked:** 23, 24, 27, 28, 29.12 all have a numeric hook and the disclaimer; 29.12 hook ("Where are 60% of opportunities?") is vague, watch its reach.
+- **Number to move:** reach and avg watch of the 24.12 post (first with the hook gate). Target stays one post at 50 by 5.1.2027; today's best this week is 4.
+- **Pipeline:** no code changed, no rebuild. Abandon check not due (28.1.2027).
+- **Numbers (7d, SLE):** 3 followers, 3 posts, reach 6, views 7, 0 likes, comments, saves, shares, visits, follows.
