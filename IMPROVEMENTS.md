@@ -462,3 +462,8 @@ One improvement per run of `stocklearneasy-ig-improve`. Read before choosing.
 - **Shipped, in the queue:** `reel.json` + `cover.jpg` added to `scheduled/2026-12-27T1200` and `2026-12-29T1200`; assets `reel-<slot>.mp4` on the `media` release return 200. Carousel images stay as the fallback. Not run through the model's video check (offline here); frames checked by eye.
 - **Number to move:** reach of the 27.12 and 29.12 Reels (carousel median 1, Reels 4 to 116 in Nov); avg watch (Reels so far 1.0 to 2.1s). Target stays one post at 50 by 5.1.2027.
 - **Numbers (7d, SLE):** 3 followers, 4 posts, reach 9, 0 saves, shares, follows. Backlog 1 to 4 done, 5 half done; nothing unblocked. Hebrew untouched. Abandon check not due (28.1.2027).
+
+## 2026-12-25: reach change, 28.12 and 30.12 posts are Reels too (built on the Pi)
+- **Shipped, in the queue:** same local build as 24.12 (no Kling credits) for `scheduled/2026-12-28T1200` (moat, hook "Can rivals copy these 5 moats?") and `2026-12-30T1200` (benchmark, "Up 17%. Is that good?"): 40s, silent, frames checked by eye, disclaimer on every card, captions identical to the carousels. `reel.json` + `cover.jpg` added, assets on the `media` release return 200. Carousel images stay as the fallback. Not run through the model's video check (offline here).
+- **Number to move:** reach of the 27 to 30.12 Reels (carousel median 1, Nov Reels 4 to 116; now 4 of the next 4 slots are Reels). Target stays one post at 50 by 5.1.2027.
+- **Numbers (7d, SLE):** 3 followers, 5 posts, reach 10, views 21, 0 saves, shares, follows. Downloads by day: 2 on 24.12 (search/browse, not creditable to IG). Backlog 1 to 4 done, 5 half done; nothing unblocked. Hebrew untouched.
