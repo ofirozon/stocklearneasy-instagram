@@ -491,3 +491,10 @@ One improvement per run of `stocklearneasy-ig-improve`. Read before choosing.
 - **Shipped, in code** (agent-manager `4171e53`, local commit; 938 tests OK): `ig_studio` says "section" and "Related section in the app" for glossary topics, "lesson" unchanged for the rest. Gated by the existing text review; not rendered live (no model call here). The 36-character row limit is left to the writer's retry.
 - **Number to move:** glossary drafts approved on the next Thursday attempts (0 of 8 so far), then saves on the first glossary post. Target stays one post at 50 by 5.1.2027 (best this week: 2).
 - **Pipeline:** SLE repo code untouched, no rebuild. Hebrew untouched. Backlog 1 to 4 done, 5 half done; nothing unblocked. Abandon check not due (28.1.2027).
+
+## 2026-12-30: no reach change shipped (queue empty after today's slot; nothing safe to ship)
+- **Found:** 7d: 3 followers, 4 posts, reach 8, views 16, 0 saves/shares/follows. Avg watch: 27.12 (40s) 5.6s, 28.12 (25s) 0.8s, 29.12 (25s) 0.6s, each reach 2 to 3. The 3-post "shorter cuts" test of 27.12 did not help (n too small to conclude either way; do not cut further on this evidence). Downloads: 28.12 0 (none creditable to IG).
+- **Queue:** `scheduled/` holds only 30.12; the 31.12 slot is empty. 14 glossary drafts for 31.12 sit in ig_drafts, none approved. Not queued by hand (autopilot owns approval; no model call from this run to re-review them).
+- **Considered and rejected:** re-airing an old episode (median reach 103, the best shape) via `repost.py` would fill the slot, but Ofir paused the old episodes on 24.11 ("look poor, account being rethought", item 70p note); it contradicts his decision, so not done. Still his call, as before.
+- **Number to move:** unchanged, one post at 50 by 5.1.2027 (best this week: 3). Unlikely at the current approach; the only shape that has ever reached 100 is the episode.
+- **Pipeline:** no code changed, no rebuild needed. Hebrew untouched. Backlog 1 to 4 done, 5 half done; nothing unblocked. Abandon check not due (28.1.2027).
