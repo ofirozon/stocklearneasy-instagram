@@ -498,3 +498,9 @@ One improvement per run of `stocklearneasy-ig-improve`. Read before choosing.
 - **Considered and rejected:** re-airing an old episode (median reach 103, the best shape) via `repost.py` would fill the slot, but Ofir paused the old episodes on 24.11 ("look poor, account being rethought", item 70p note); it contradicts his decision, so not done. Still his call, as before.
 - **Number to move:** unchanged, one post at 50 by 5.1.2027 (best this week: 3). Unlikely at the current approach; the only shape that has ever reached 100 is the episode.
 - **Pipeline:** no code changed, no rebuild needed. Hebrew untouched. Backlog 1 to 4 done, 5 half done; nothing unblocked. Abandon check not due (28.1.2027).
+
+## 2026-12-31: no reach change shipped (28/29.12 glossary fixes worked; 1.1 slot still empty)
+- **Found:** the 31.12 glossary post (`glossary-valuation`, hook "Know these 5 terms?", carousel) was approved and published 12:00: the first glossary post ever (was 0 of 8 approved). Reach 1, views 2, 0 saves so far (too early). 7d: 3 followers, 4 posts, reach 8, views 14, 0 saves/shares/follows. Avg watch: 27.12 5.6s, 28.12 0.8s, 29.12 0.6s, 30.12 3.4s. Downloads not creditable to IG.
+- **Queue:** `scheduled/` is empty for 1.1.2027; the autopilot's drafts for 3.1 (fomo) exist, none for 1.1 queued. Autopilot owns approval and there is no model call here, so nothing queued by hand. Episode re-air still blocked by the owner pause (24.11).
+- **Number to move:** unchanged, one post at 50 by 5.1.2027 (best this week: 3). Saves on the 31.12 glossary post (target above 0).
+- **Pipeline:** no code changed, no rebuild. Hebrew untouched. Backlog 1 to 4 done, 5 half done; nothing unblocked. Abandon check not due (28.1.2027). Monthly backlog review due on the first January run.
