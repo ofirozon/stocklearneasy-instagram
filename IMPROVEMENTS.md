@@ -504,3 +504,10 @@ One improvement per run of `stocklearneasy-ig-improve`. Read before choosing.
 - **Queue:** `scheduled/` is empty for 1.1.2027; the autopilot's drafts for 3.1 (fomo) exist, none for 1.1 queued. Autopilot owns approval and there is no model call here, so nothing queued by hand. Episode re-air still blocked by the owner pause (24.11).
 - **Number to move:** unchanged, one post at 50 by 5.1.2027 (best this week: 3). Saves on the 31.12 glossary post (target above 0).
 - **Pipeline:** no code changed, no rebuild. Hebrew untouched. Backlog 1 to 4 done, 5 half done; nothing unblocked. Abandon check not due (28.1.2027). Monthly backlog review due on the first January run.
+
+## 2027-01-01: no reach change shipped (1.1 and 2.1 slots empty; monthly backlog review done)
+- **Found:** 7d: 3 followers, 5 posts, reach 9, views 16, 0 saves/shares/follows. The 31.12 glossary post: reach 1, views 2, 0 saves (too early). Avg watch: 27.12 5.6s, 28.12 0.8s, 29.12 0.6s, 30.12 3.4s. Downloads last 14 days are search/browse only, none creditable to IG.
+- **Queue:** no slot for 1.1 or 2.1; the only drafts on disk are for 3.1 (bid-ask, fomo), none approved. The autopilot owns approval and this run has no model call, so nothing queued by hand. Episode re-air still blocked by the owner pause (24.11).
+- **Monthly backlog review (January):** the backlog holds 5 items, 1 to 4 done, 5 half done; no item's premise was found wrong, none deleted. Items 91 and 92 are not in the current file; the abandon rule lives in metrics/abandon.md (next check 28.1.2027, not due).
+- **Number to move:** unchanged, one post at 50 by 5.1.2027 (best this week: 3). Unlikely at the current approach; only the episode shape has reached 100.
+- **Pipeline:** no code changed, no rebuild. Hebrew untouched.
