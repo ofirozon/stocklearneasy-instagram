@@ -511,3 +511,9 @@ One improvement per run of `stocklearneasy-ig-improve`. Read before choosing.
 - **Monthly backlog review (January):** the backlog holds 5 items, 1 to 4 done, 5 half done; no item's premise was found wrong, none deleted. Items 91 and 92 are not in the current file; the abandon rule lives in metrics/abandon.md (next check 28.1.2027, not due).
 - **Number to move:** unchanged, one post at 50 by 5.1.2027 (best this week: 3). Unlikely at the current approach; only the episode shape has reached 100.
 - **Pipeline:** no code changed, no rebuild. Hebrew untouched.
+
+## 2027-01-02: reach change, model JSON with a trailing comma no longer rejects a draft
+- **Found:** 7d: 3 followers, 5 posts, reach 9, views 16, 0 saves/shares/follows. 31.12 glossary post reach 1. No slot queued for 1.1, 2.1 or 3.1: the 3.1 drafts (fomo, bid-ask, time-horizon) were all rejected. The bid-ask one carried "Illegal trailing comma before end of array" among its problems. Mid-fade fix (098cef0) is in place; that rejection's cause is not reproduced without a model call. Downloads: 0 creditable to IG (referrer series all 0).
+- **Shipped, in code** (agent-manager, local commit, 941 tests OK): `llm.extract_json` drops trailing commas (outside strings) and retries. Not rendered live (no model call here).
+- **Number to move:** drafts approved per day (0 of the last 3), then one post at 50 by 5.1.2027 (best this week: 3; unlikely). Episode re-air still blocked by the 24.11 owner pause.
+- **Pipeline:** SLE repo code untouched, no rebuild. Hebrew untouched. Backlog nothing unblocked. Abandon check not due (28.1.2027).
